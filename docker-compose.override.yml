@@ -1,0 +1,62 @@
+# Docker Compose Override for Local Development
+# This file is automatically merged with docker-compose.yml
+# Use this for local development customizations
+
+version: '3.8'
+
+services:
+  # Enable hot reload for services by mounting source code
+  # Uncomment these sections if you want to develop with live reload
+  
+  # product-service:
+  #   volumes:
+  #     - ./product-service/src:/app/src
+  #   environment:
+  #     SPRING_DEVTOOLS_RESTART_ENABLED: 'true'
+  
+  # order-service:
+  #   volumes:
+  #     - ./order-service/src:/app/src
+  #   environment:
+  #     SPRING_DEVTOOLS_RESTART_ENABLED: 'true'
+  
+  # inventory-service:
+  #   volumes:
+  #     - ./inventory-service/src:/app/src
+  #   environment:
+  #     SPRING_DEVTOOLS_RESTART_ENABLED: 'true'
+  
+  # payment-service:
+  #   volumes:
+  #     - ./payment-service/src:/app/src
+  #   environment:
+  #     SPRING_DEVTOOLS_RESTART_ENABLED: 'true'
+  
+  # notification-service:
+  #   volumes:
+  #     - ./notification-service/src:/app/src
+  #   environment:
+  #     SPRING_DEVTOOLS_RESTART_ENABLED: 'true'
+
+  # Increase log verbosity for debugging
+  # Uncomment to enable debug logging
+  
+  # product-service:
+  #   environment:
+  #     LOGGING_LEVEL_COM_ECOMMERCE: DEBUG
+  
+  # order-service:
+  #   environment:
+  #     LOGGING_LEVEL_COM_ECOMMERCE: DEBUG
+  
+  # inventory-service:
+  #   environment:
+  #     LOGGING_LEVEL_COM_ECOMMERCE: DEBUG
+  
+  # payment-service:
+  #   environment:
+  #     LOGGING_LEVEL_COM_ECOMMERCE: DEBUG
+  
+  # notification-service:
+  #   environment:
+  #     LOGGING_LEVEL_COM_ECOMMERCE: DEBUG

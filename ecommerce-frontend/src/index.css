@@ -1,0 +1,56 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Global styles */
+body {
+  margin: 0;
+  font-family: 'Amazon Ember', Arial, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  @apply bg-white text-amazon-dark-gray dark:bg-amazon-dark-gray dark:text-amazon-light-gray;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New', monospace;
+}
+
+/* Custom utility classes */
+@layer components {
+  .btn-primary {
+    @apply bg-amazon-orange text-white font-medium py-2 px-4 rounded shadow-button hover:bg-opacity-90 transition-all duration-200;
+  }
+
+  .btn-secondary {
+    @apply border-2 border-amazon-medium-gray text-amazon-dark-gray font-medium py-2 px-4 rounded hover:bg-amazon-light-gray transition-all duration-200 dark:text-amazon-light-gray dark:border-amazon-light-gray dark:hover:bg-amazon-blue;
+  }
+
+  .card {
+    @apply bg-white rounded-md shadow-card hover:shadow-card-hover transition-shadow duration-200 dark:bg-amazon-blue dark:shadow-lg;
+  }
+
+  .input-field {
+    @apply w-full px-3 py-2 border border-amazon-medium-gray rounded focus:outline-none focus:ring-2 focus:ring-amazon-orange focus:border-transparent dark:bg-amazon-dark-blue dark:border-amazon-medium-gray dark:text-amazon-light-gray;
+  }
+}
+
+/* Dark mode specific styles */
+@layer utilities {
+  .dark .text-primary {
+    @apply text-amazon-light-gray;
+  }
+  
+  .dark .text-secondary {
+    @apply text-amazon-medium-gray;
+  }
+  
+  .dark .bg-primary {
+    @apply bg-amazon-dark-blue;
+  }
+  
+  .dark .bg-secondary {
+    @apply bg-amazon-blue;
+  }
+}
